@@ -1,0 +1,10 @@
+{
+  "name": "CISPBOOK 网络安全认证智能学习平台",
+  "short_name": "CISPBOOK",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#5268e8",
+  "description": "面向网络安全认证考试的个人学习、练习、模考与学情分析平台。"
+}
