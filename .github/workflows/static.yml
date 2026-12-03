@@ -39,8 +39,9 @@ jobs:
           test -s manifest.webmanifest
           test -s sw.js
           test -f .nojekyll
+          test -s CNAME
           mkdir -p dist
-          cp index.html 404.html manifest.webmanifest sw.js .nojekyll dist/
+          cp index.html 404.html manifest.webmanifest sw.js .nojekyll CNAME dist/
           node --check sw.js
           python - <<'PY'
           import re

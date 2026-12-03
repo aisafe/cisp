@@ -20,9 +20,9 @@ Pages 静态站点已解压到仓库根目录：
 
 `.github/workflows/pages.yml` 会在推送到 `main` 后校验根目录发布文件，并只将站点文件打包部署，不会将服务器镜像发布到 Pages。
 
-首次启用时，在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。部署工作流成功后，站点地址为：
+在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。自定义域名配置为 `www.cispbook.com`，并由 `CNAME` 文件保留；DNS 指向 GitHub Pages 且证书就绪后，可通过 HTTPS 访问：
 
-<https://aisafe.github.io/cisp/>
+<https://www.cispbook.com/>
 
 ## 能力与安全边界
 
