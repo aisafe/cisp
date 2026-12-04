@@ -1,4 +1,4 @@
-const CACHE='cispbook-static-v1.0.0';
+const CACHE='cispbook-static-v1.0.0-auth-proxy';
 const CORE=['./','./index.html','./404.html','./manifest.webmanifest','./icon.svg','./cispbook-config.js'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));

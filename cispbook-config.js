@@ -1,5 +1,4 @@
-// Public deployment configuration only. Never put service_role, secret keys, or model keys here.
+// Public app endpoint only. Supabase credentials belong in the proxy's secret store.
 window.CISPBOOK_CONFIG = Object.freeze({
-  supabaseUrl: "",
-  supabaseAnonKey: ""
+  authApiUrl: "https://api.cispbook.com"
 });
