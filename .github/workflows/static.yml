@@ -40,12 +40,14 @@ jobs:
           test -s cispbook-config.js
           test -s manifest.webmanifest
           test -s sw.js
+          test -s app-sdk.js
           test -f .nojekyll
           test -s CNAME
           mkdir -p dist
-          cp index.html 404.html icon.svg cispbook-config.js manifest.webmanifest sw.js .nojekyll CNAME dist/
+          cp index.html 404.html icon.svg cispbook-config.js manifest.webmanifest sw.js app-sdk.js .nojekyll CNAME dist/
           node --check sw.js
           node --check cispbook-config.js
+          node --check app-sdk.js
           python - <<'PY'
           import re
           from pathlib import Path
